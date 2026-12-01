@@ -2622,7 +2622,7 @@
              "originalElement": "",
              "props": {},
              "rawStyles": {
-              "aspectRatio": "1/erp/1",
+              "aspectRatio": "1/1",
               "object-fit": "contain"
              },
              "referenceBlockId": null,
@@ -2733,7 +2733,7 @@
                 }
                },
                "rawStyles": {
-                "aspectRatio": "1/erp/1",
+                "aspectRatio": "1/1",
                 "flex": "1 0 0"
                },
                "referenceBlockId": null,
@@ -3064,7 +3064,7 @@
                       "width": "20px"
                      },
                      "blockId": "dfudsv0mv",
-                     "blockName": "icon/erp/solid/star",
+                     "blockName": "icon/solid/star",
                      "children": [],
                      "classes": [],
                      "customAttributes": {},
@@ -3091,7 +3091,7 @@
                       "width": "20px"
                      },
                      "blockId": "kxi3a0p3i",
-                     "blockName": "icon/erp/solid/star",
+                     "blockName": "icon/solid/star",
                      "children": [],
                      "classes": [],
                      "customAttributes": {},
@@ -3118,7 +3118,7 @@
                       "width": "20px"
                      },
                      "blockId": "hwuafvn17",
-                     "blockName": "icon/erp/solid/star",
+                     "blockName": "icon/solid/star",
                      "children": [],
                      "classes": [],
                      "customAttributes": {},
@@ -3145,7 +3145,7 @@
                       "width": "20px"
                      },
                      "blockId": "jg0gwiqio",
-                     "blockName": "icon/erp/solid/star",
+                     "blockName": "icon/solid/star",
                      "children": [],
                      "classes": [],
                      "customAttributes": {},
@@ -3172,7 +3172,7 @@
                       "width": "20px"
                      },
                      "blockId": "4rcnmy0t8",
-                     "blockName": "icon/erp/line/star",
+                     "blockName": "icon/line/star",
                      "children": [],
                      "classes": [],
                      "customAttributes": {},
@@ -3757,7 +3757,7 @@
                           "width": "100%"
                          },
                          "blockId": "6y0wxzsrr",
-                         "blockName": "icon/erp/line/dash",
+                         "blockName": "icon/line/dash",
                          "children": [],
                          "classes": [],
                          "customAttributes": {},
@@ -3845,7 +3845,7 @@
                           "width": "100%"
                          },
                          "blockId": "2ytyu2uoi",
-                         "blockName": "icon/erp/line/small-add",
+                         "blockName": "icon/line/small-add",
                          "children": [],
                          "classes": [],
                          "customAttributes": {},
@@ -5844,7 +5844,7 @@
                     "width": "16px"
                    },
                    "blockId": "y0coigp5y",
-                   "blockName": "icon/erp/solid/star",
+                   "blockName": "icon/solid/star",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -5871,7 +5871,7 @@
                     "width": "16px"
                    },
                    "blockId": "t7zqo343d",
-                   "blockName": "icon/erp/solid/star",
+                   "blockName": "icon/solid/star",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -5898,7 +5898,7 @@
                     "width": "16px"
                    },
                    "blockId": "c3xj3dvn5",
-                   "blockName": "icon/erp/solid/star",
+                   "blockName": "icon/solid/star",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -5925,7 +5925,7 @@
                     "width": "16px"
                    },
                    "blockId": "g3srhqzqb",
-                   "blockName": "icon/erp/solid/star",
+                   "blockName": "icon/solid/star",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -5952,7 +5952,7 @@
                     "width": "16px"
                    },
                    "blockId": "c0xtz144d",
-                   "blockName": "icon/erp/line/star",
+                   "blockName": "icon/line/star",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -6163,7 +6163,7 @@
                       "width": "16px"
                      },
                      "blockId": "1w8lg3vq4",
-                     "blockName": "icon/erp/solid/star",
+                     "blockName": "icon/solid/star",
                      "children": [],
                      "classes": [],
                      "customAttributes": {},
@@ -6617,7 +6617,7 @@
                     "width": "100%"
                    },
                    "blockId": "1xx92axmx",
-                   "blockName": "icon/erp/line/sort",
+                   "blockName": "icon/line/sort",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -7033,7 +7033,7 @@
                             "width": "16px"
                            },
                            "blockId": "4whpkamto",
-                           "blockName": "icon/erp/solid/star",
+                           "blockName": "icon/solid/star",
                            "children": [],
                            "classes": [],
                            "customAttributes": {},
@@ -7060,7 +7060,7 @@
                             "width": "16px"
                            },
                            "blockId": "14jvioogl",
-                           "blockName": "icon/erp/solid/star",
+                           "blockName": "icon/solid/star",
                            "children": [],
                            "classes": [],
                            "customAttributes": {},
@@ -7087,7 +7087,7 @@
                             "width": "16px"
                            },
                            "blockId": "jyjbrervw",
-                           "blockName": "icon/erp/solid/star",
+                           "blockName": "icon/solid/star",
                            "children": [],
                            "classes": [],
                            "customAttributes": {},
@@ -7114,7 +7114,7 @@
                             "width": "16px"
                            },
                            "blockId": "wfbt6w0nk",
-                           "blockName": "icon/erp/solid/star",
+                           "blockName": "icon/solid/star",
                            "children": [],
                            "classes": [],
                            "customAttributes": {},
@@ -7141,7 +7141,7 @@
                             "width": "16px"
                            },
                            "blockId": "ns6i7sn3e",
-                           "blockName": "icon/erp/line/star",
+                           "blockName": "icon/line/star",
                            "children": [],
                            "classes": [],
                            "customAttributes": {},
@@ -7610,7 +7610,7 @@
             "padding": "20px 24px 24px 24px",
             "width": "400px"
            },
-           "blockClientScript": "const state = {\n  web_item: block_data.web_item,\n  rating: 3.5 /erp/ 5,\n  title: \"\",\n  comment: \"\",\n};\n\nlisten(\"update-rating\", (e) => {\n  state.rating = e.detail.rating;\n});\n\nlisten(\"update-title\", (e) => {\n  state.title = e.detail.title;\n});\n\nlisten(\"update-comment\", (e) => {\n  state.comment = e.detail.comment;\n});\n\nlisten(\"submit-review\", async (e) => {\n  console.log(state)\n  try {\n    if (!state.title) {\n      dispatch(\"show-toast\", {\n        type: \"warning\",\n        message: \"Title is required!\",\n      });\n      return;\n    }\n    await frappe_call(\n      \"POST\",\n      \"webshop.webshop.doctype.item_review.item_review.add_item_review\",\n      { ...state }\n    );\n    window.location.reload();\n  } catch (error) {\n    dispatch(\"show-toast\", {\n      type: \"error\",\n      message: \"Could not add review!\",\n    });\n  }\n});\n",
+           "blockClientScript": "const state = {\n  web_item: block_data.web_item,\n  rating: 3.5 / 5,\n  title: \"\",\n  comment: \"\",\n};\n\nlisten(\"update-rating\", (e) => {\n  state.rating = e.detail.rating;\n});\n\nlisten(\"update-title\", (e) => {\n  state.title = e.detail.title;\n});\n\nlisten(\"update-comment\", (e) => {\n  state.comment = e.detail.comment;\n});\n\nlisten(\"submit-review\", async (e) => {\n  console.log(state)\n  try {\n    if (!state.title) {\n      dispatch(\"show-toast\", {\n        type: \"warning\",\n        message: \"Title is required!\",\n      });\n      return;\n    }\n    await frappe_call(\n      \"POST\",\n      \"webshop.webshop.doctype.item_review.item_review.add_item_review\",\n      { ...state }\n    );\n    window.location.reload();\n  } catch (error) {\n    dispatch(\"show-toast\", {\n      type: \"error\",\n      message: \"Could not add review!\",\n    });\n  }\n});\n",
            "blockId": "lzfl4nfc5",
            "blockName": "Review Modal",
            "children": [
@@ -7715,7 +7715,7 @@
                   "width": "16px"
                  },
                  "blockId": "gc1oke403",
-                 "blockName": "icon/erp/line/close",
+                 "blockName": "icon/line/close",
                  "children": [],
                  "classes": [],
                  "customAttributes": {},
