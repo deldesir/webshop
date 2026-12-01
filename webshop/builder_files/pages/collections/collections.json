@@ -2751,7 +2751,7 @@
                     "alignSelf": "stretch",
                     "objectFit": "cover"
                    },
-                   "blockDataScript": "block.is_image_available = bool(block.collection_image)\nblock.collection_image = block.collection_image or \"/erp/assets/webshop/builder_assets/image.webp\"",
+                   "blockDataScript": "block.is_image_available = bool(block.collection_image)\nblock.collection_image = block.collection_image or \"/assets/webshop/builder_assets/image.webp\"",
                    "blockId": "1tzuobh7q",
                    "blockName": "image 2",
                    "children": [],
@@ -2830,7 +2830,7 @@
                  "originalElement": "",
                  "props": {},
                  "rawStyles": {
-                  "aspectRatio": "1/erp/1"
+                  "aspectRatio": "1/1"
                  },
                  "referenceBlockId": null,
                  "tabletStyles": {},
