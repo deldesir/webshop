@@ -2934,7 +2934,7 @@
         "position": "static",
         "width": "100%"
        },
-       "blockDataScript": "page = 1\nif frappe.form_dict.page:\n  try:\n    page = int(frappe.form_dict.page)\n  except:\n    pass\n\ndef fill_missing_keys(data, keys, default=\"N/erp/A\"):\n    def is_null(value):\n        return value is None or value == \"\" or value == [] or value == {}\n\n    for key in keys:\n        if key not in data or is_null(data[key]):\n            data[key] = default\n\n    return data\n\n\nhide_variants = bool(frappe.call(\"webshop.webshop.api.hide_variant_in_product_list\"))\nproducts_per_page = frappe.call(\"webshop.webshop.api.products_per_page\")\n\nfilters = frappe.call(\"webshop.webshop.utils.misc.parse_json\", val=props[\"filters\"])\nfilters[\"published\"] = 1\n\ntotal_items = frappe.call(\n    \"webshop.webshop.api.total_items\", filters=filters, exclude_variants=hide_variants\n)\nblock.total_items = total_items\n\noffset = products_per_page * (page - 1)\noverflowed = offset >= total_items\n\nitems = frappe.call(\n    \"webshop.webshop.api.list_items\",\n    filters=filters,\n    limit=products_per_page,\n    offset=offset if not overflowed else 0,\n    exclude_variants=hide_variants,\n)\n\npage = page if not overflowed else 1\nif (page - 1) * products_per_page + len(items) < total_items:\n    block.more_pages = True\nelse:\n    block.more_pages = False\nblock.page = page\n\n\nfor item in items:\n    if not item: continue\n    item[\"route\"] = f\"/item/{item.name}\"\n\nblock.items = [fill_missing_keys(item, [\"website_image\"], \"\") for item in items]\n",
+       "blockDataScript": "page = 1\nif frappe.form_dict.page:\n  try:\n    page = int(frappe.form_dict.page)\n  except:\n    pass\n\ndef fill_missing_keys(data, keys, default=\"N/A\"):\n    def is_null(value):\n        return value is None or value == \"\" or value == [] or value == {}\n\n    for key in keys:\n        if key not in data or is_null(data[key]):\n            data[key] = default\n\n    return data\n\n\nhide_variants = bool(frappe.call(\"webshop.webshop.api.hide_variant_in_product_list\"))\nproducts_per_page = frappe.call(\"webshop.webshop.api.products_per_page\")\n\nfilters = frappe.call(\"webshop.webshop.utils.misc.parse_json\", val=props[\"filters\"])\nfilters[\"published\"] = 1\n\ntotal_items = frappe.call(\n    \"webshop.webshop.api.total_items\", filters=filters, exclude_variants=hide_variants\n)\nblock.total_items = total_items\n\noffset = products_per_page * (page - 1)\noverflowed = offset >= total_items\n\nitems = frappe.call(\n    \"webshop.webshop.api.list_items\",\n    filters=filters,\n    limit=products_per_page,\n    offset=offset if not overflowed else 0,\n    exclude_variants=hide_variants,\n)\n\npage = page if not overflowed else 1\nif (page - 1) * products_per_page + len(items) < total_items:\n    block.more_pages = True\nelse:\n    block.more_pages = False\nblock.page = page\n\n\nfor item in items:\n    if not item: continue\n    item[\"route\"] = f\"/item/{item.name}\"\n\nblock.items = [fill_missing_keys(item, [\"website_image\"], \"\") for item in items]\n",
        "blockId": "wcaz6r00u",
        "blockName": "Frame 62",
        "children": [
@@ -3316,7 +3316,7 @@
                     "width": "100%"
                    },
                    "blockId": "rfzln9g9o",
-                   "blockName": "icon/erp/line/down",
+                   "blockName": "icon/line/down",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -3441,7 +3441,7 @@
                     "width": "100%"
                    },
                    "blockId": "h5i7l0btc",
-                   "blockName": "icon/erp/line/down",
+                   "blockName": "icon/line/down",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -3585,7 +3585,7 @@
                   "width": "100%"
                  },
                  "blockId": "2w4rik84i",
-                 "blockName": "icon/erp/line/down",
+                 "blockName": "icon/line/down",
                  "children": [],
                  "classes": [],
                  "customAttributes": {},

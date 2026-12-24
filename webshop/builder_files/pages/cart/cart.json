@@ -3038,7 +3038,7 @@
                   "width": "16px"
                  },
                  "blockId": "sdxorwjyb",
-                 "blockName": "icon/erp/line/email",
+                 "blockName": "icon/line/email",
                  "children": [],
                  "classes": [],
                  "customAttributes": {},
@@ -3548,7 +3548,7 @@
                    "attributes": {},
                    "baseStyles": {},
                    "blockId": "gueviorlv",
-                   "blockName": "icon/erp/line/add-md",
+                   "blockName": "icon/line/add-md",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -3646,7 +3646,7 @@
                  "attributes": {},
                  "baseStyles": {},
                  "blockId": "00kbp9fcp",
-                 "blockName": "Title /erp/ PIN",
+                 "blockName": "Title / PIN",
                  "children": [
                   {
                    "activeState": null,
@@ -3767,7 +3767,7 @@
                  "attributes": {},
                  "baseStyles": {},
                  "blockId": "b9lazky3i",
-                 "blockName": "City /erp/ State / Country",
+                 "blockName": "City / State / Country",
                  "children": [
                   {
                    "activeState": null,
@@ -4398,7 +4398,7 @@
                    "attributes": {},
                    "baseStyles": {},
                    "blockId": "ofhyhj5z6",
-                   "blockName": "icon/erp/line/add-md",
+                   "blockName": "icon/line/add-md",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -4496,7 +4496,7 @@
                  "attributes": {},
                  "baseStyles": {},
                  "blockId": "chgz5urul",
-                 "blockName": "Title /erp/ PIN",
+                 "blockName": "Title / PIN",
                  "children": [
                   {
                    "activeState": null,
@@ -4617,7 +4617,7 @@
                  "attributes": {},
                  "baseStyles": {},
                  "blockId": "69ejn0hg3",
-                 "blockName": "City /erp/ State / Country",
+                 "blockName": "City / State / Country",
                  "children": [
                   {
                    "activeState": null,
@@ -4995,7 +4995,7 @@
                   "width": "100%"
                  },
                  "blockId": "z0krpm376",
-                 "blockName": "icon/erp/line/payment-card",
+                 "blockName": "icon/line/payment-card",
                  "children": [],
                  "classes": [],
                  "customAttributes": {},
@@ -5242,7 +5242,7 @@
                  "originalElement": "",
                  "props": {},
                  "rawStyles": {
-                  "aspectRatio": "25/erp/12"
+                  "aspectRatio": "25/12"
                  },
                  "referenceBlockId": null,
                  "tabletStyles": {},
@@ -5313,7 +5313,7 @@
                  "originalElement": "",
                  "props": {},
                  "rawStyles": {
-                  "aspectRatio": "43/erp/12"
+                  "aspectRatio": "43/12"
                  },
                  "referenceBlockId": null,
                  "tabletStyles": {},
@@ -5603,7 +5603,7 @@
                     "width": "16px"
                    },
                    "blockId": "mrvtya28a",
-                   "blockName": "icon/erp/line/email",
+                   "blockName": "icon/line/email",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -6442,7 +6442,7 @@
                         "width": "100%"
                        },
                        "blockId": "6zisbu36o",
-                       "blockName": "icon/erp/line/down",
+                       "blockName": "icon/line/down",
                        "children": [],
                        "classes": [],
                        "customAttributes": {},
@@ -7149,7 +7149,7 @@
                      "originalElement": "",
                      "props": {},
                      "rawStyles": {
-                      "aspectRatio": "8/erp/5"
+                      "aspectRatio": "8/5"
                      },
                      "referenceBlockId": null,
                      "tabletStyles": {},
@@ -7187,7 +7187,7 @@
                      "originalElement": "",
                      "props": {},
                      "rawStyles": {
-                      "aspectRatio": "8/erp/5"
+                      "aspectRatio": "8/5"
                      },
                      "referenceBlockId": null,
                      "tabletStyles": {},
@@ -7225,7 +7225,7 @@
                      "originalElement": "",
                      "props": {},
                      "rawStyles": {
-                      "aspectRatio": "8/erp/5"
+                      "aspectRatio": "8/5"
                      },
                      "referenceBlockId": null,
                      "tabletStyles": {},
@@ -7263,7 +7263,7 @@
                      "originalElement": "",
                      "props": {},
                      "rawStyles": {
-                      "aspectRatio": "8/erp/5"
+                      "aspectRatio": "8/5"
                      },
                      "referenceBlockId": null,
                      "tabletStyles": {},
@@ -7446,7 +7446,7 @@
                           "width": "100%"
                          },
                          "blockId": "em6h0az08",
-                         "blockName": "icon/erp/line/lock",
+                         "blockName": "icon/line/lock",
                          "children": [],
                          "classes": [],
                          "customAttributes": {},
@@ -8853,7 +8853,7 @@
                         "width": "100%"
                        },
                        "blockId": "en3jdt2g7",
-                       "blockName": "icon/erp/line/dash",
+                       "blockName": "icon/line/dash",
                        "children": [],
                        "classes": [],
                        "customAttributes": {},
@@ -8951,7 +8951,7 @@
                         "width": "100%"
                        },
                        "blockId": "vhtbt140v",
-                       "blockName": "icon/erp/line/small-add",
+                       "blockName": "icon/line/small-add",
                        "children": [],
                        "classes": [],
                        "customAttributes": {},
@@ -9216,7 +9216,7 @@
                     "width": "100%"
                    },
                    "blockId": "amgdq7qzs",
-                   "blockName": "icon/erp/line/small-down",
+                   "blockName": "icon/line/small-down",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
@@ -9523,7 +9523,7 @@
                     "width": "100%"
                    },
                    "blockId": "pv7zgi0ag",
-                   "blockName": "icon/erp/line/close",
+                   "blockName": "icon/line/close",
                    "children": [],
                    "classes": [],
                    "customAttributes": {},
